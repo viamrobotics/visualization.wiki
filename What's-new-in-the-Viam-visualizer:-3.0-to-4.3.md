@@ -29,7 +29,7 @@ Move mode got the most work in this cycle.
 - **Plan as you go.** Mtove and Preview are now one panel. When the target stops moving, the visualizer plans the move for you. Previews open on their final frame, and the panel remembers whether you prefer waypoints or an interpolated preview.
 - **Saved poses.** Save an arm's current pose from Move mode, and it's stored as an arm-position-saver. Saved poses show up as ghosts in a Saved poses folder in the world tree, where you can send the arm back to one or delete it.
 - **Stop button.** Stop halts the arm during Move, Execute plan, and Move to pose.
-- **Smoother live poses.** Arm and gantry frames now follow joint readings directly instead of polling `getPose` for each frame, so live motion uses much less bandwidth.
+- **Smoother live poses.** Arm and gantry frames now follow joint readings directly instead of polling `getPose` for each frame, so live motion uses much less bandwidth and all links move in unison.
 
 ## Editing scenes
 
