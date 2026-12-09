@@ -10,7 +10,7 @@ This post covers important features shipped from 3.0 through 4.3
 <img width='50%' alt="Screenshot 2026-12-07 at 14 27 03" src="https://github.com/user-attachments/assets/35911d5b-d0a7-4a09-b6c7-1cf2002792f1" />
 </p>
 
-- **WebGPU rendering.** The scene now renders with WebGPU and falls back to WebGL2 in browsers that don't support it yet. The scene also stops redrawing when nothing has changed, such as when polled poses are the same, when we can determine that objects are static, or when an object is just sitting selected.
+- **WebGPU rendering.** The scene now renders with WebGPU and falls back to WebGL2 in browsers that don't support it yet. The swap to this technology was to further invest in rendering more complex scenes with higher fidelity. The scene also now stops redrawing when nothing has changed, such as when polled poses are the same, when we can determine that objects are static, or when an object is just sitting selected.
 - **Ambient occlusion.** Realistic mode now adds soft contact shadows to opaque and translucent geometry, so parts read as solid and their spacing is easier to judge. You can turn it off or adjust its strength in settings.
 - **Geometry opacity.** A new setting controls how see-through colliders and other translucent geometry are.
 - **Cylinders.** Cylinder geometry draws everywhere it can appear: frame configs, kinematic models, and motion plans. On viam-server v1.18 or newer, you can also pick it in the frame and obstacle editors.
