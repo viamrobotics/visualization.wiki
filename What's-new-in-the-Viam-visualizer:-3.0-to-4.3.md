@@ -26,8 +26,8 @@ Move mode got the most work in this cycle.
 
 - **Live IK ghost.** While you drag the move gizmo, a ghost of the arm follows along and shows the IK solution in real time. This also works for frames the arm carries, such as a gripper or tool tip.
 - **Reach and travel in the scene.** Labels next to the target show how far the move travels and whether IK can reach the pose, so you know before you plan.
-- **Plan as you go.** Mtove and Preview are now one panel. When the target stops moving, the visualizer plans the move for you. Previews open on their final frame, and the panel remembers whether you prefer waypoints or an interpolated preview.
-- **Saved poses.** Save an arm's current pose from Move mode, and it's stored as an arm-position-saver. Saved poses show up as ghosts in a Saved poses folder in the world tree, where you can send the arm back to one or delete it.
+- **Plan as you go.** Move and Preview are now one panel. When the target stops moving, the visualizer plans the move for you. Previews open on their final frame.
+- **Save poses.** Save an arm's current pose from Move mode, and it's stored as an arm-position-saver. Saved poses show up in a Saved poses folder in the world tree, where you can send the arm back to one or delete it.
 - **Stop button.** Stop halts the arm during Move, Execute plan, and Move to pose.
 - **Smoother live poses.** Arm and gantry frames now follow joint readings directly instead of polling `getPose` for each frame, so live motion uses much less bandwidth and all links move in unison.
 
