@@ -1,6 +1,6 @@
 Dec 9, 2026 · @Micheal Parks
 
-Since 3.0, the Viam visualizer has introduced a lot of features with the intent of making it easier to work with robots that move. You can drag an arm's target and see its inverse kinematics solution as you go, export your scene as a URDF, and create and edit several obstacles at once in build mode.
+Since 3.0, the Viam visualizer, or the 3D Scene tab in app.viam.com, has introduced a lot of features with the intent of making it easier to work with robots that move. You can drag an arm's target and see its inverse kinematics solution as you go, export your scene as a URDF, and create and edit several obstacles at once in build mode.
 
 This post covers important features shipped from 3.0 through 4.3
 
